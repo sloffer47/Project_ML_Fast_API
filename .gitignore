@@ -1,0 +1,35 @@
+__pycache__/
+.env
+.venv/
+data/
+*.pyc
+*.pkl
+*.joblib
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+# Fichiers sensibles et secrets
+.kaggle/
+kaggle.json
+*.key
+.env
+
+# Données locales
+data/
+*.csv
+*.zip
+
+# Modèles
+models/
+*.joblib
+*.pkl
+
+# Logs
+logs/
+*.log
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
